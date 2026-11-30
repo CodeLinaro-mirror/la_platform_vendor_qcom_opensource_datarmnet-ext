@@ -37,6 +37,9 @@ define_mem("shikra", "perf")
 define_mem("waipio", "consolidate")
 define_mem("waipio", "perf")
 
+define_mem("shikra_tiny", "consolidate")
+define_mem("shikra_tiny", "perf")
+
 package(
 	default_visibility = [
 	"//visibility:public", ],
